@@ -1,0 +1,7 @@
+C:\Users\Ucenik\source\repos\testDjidoda2\testDjidoda2\bin\Debug\testDjidoda2.exe.config
+C:\Users\Ucenik\source\repos\testDjidoda2\testDjidoda2\bin\Debug\testDjidoda2.exe
+C:\Users\Ucenik\source\repos\testDjidoda2\testDjidoda2\bin\Debug\testDjidoda2.pdb
+C:\Users\Ucenik\source\repos\testDjidoda2\testDjidoda2\obj\Debug\testDjidoda2.csproj.AssemblyReference.cache
+C:\Users\Ucenik\source\repos\testDjidoda2\testDjidoda2\obj\Debug\testDjidoda2.csproj.CoreCompileInputs.cache
+C:\Users\Ucenik\source\repos\testDjidoda2\testDjidoda2\obj\Debug\testDjidoda2.exe
+C:\Users\Ucenik\source\repos\testDjidoda2\testDjidoda2\obj\Debug\testDjidoda2.pdb
